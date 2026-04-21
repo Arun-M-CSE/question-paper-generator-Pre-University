@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+generated_questions_history.json
+generated_six_marks_history.json
+generated_twelve_marks_history.json

@@ -1,0 +1,75 @@
+Machine Learning Syllabus (EBCS22015)
+
+Course Code: EBCS22015
+Course Name: Machine Learning
+Category: Core
+Prerequisite: Artificial Intelligence
+Credits (C): 3 (3 hours Theory)
+
+🎯 OBJECTIVES
+
+The students should be made to:
+
+Understand the need for machine learning for various problem solving.
+
+Known the various supervised, semi-supervised and unsupervised machine learning.
+
+Understand the latest trends in machine learning.
+
+Design appropriate machine learning algorithms for problem solving.
+
+✅ COURSE OUTCOMES (COs)
+
+Students will be able to:
+
+CO1: Understand various machine learning algorithms and terminologies and perform data pre-processing [L2]
+
+CO2: Apply appropriate supervised learning algorithms to design predictive models to solve any given problem [L3]
+
+CO3: Apply appropriate unsupervised learning algorithms and develop applications for performing clustering and dimensionality reduction [L3]
+
+CO4: Evaluate the solutions for complex problems using artificial neural networks and kernel machines [L5]
+
+CO5: Understand and apply probabilistic graphical models for suitable applications [L2]
+
+📚 SYLLABUS CONTENT
+
+Total Hours: 45
+
+UNIT I: INTRODUCTION TO MACHINE LEARNING (9 Hrs)
+
+Machine Learning Fundamentals - Types of Machine Learning - Supervised, Unsupervised, Reinforcement - The Machine Learning process. Terminologies in ML - Testing ML algorithms: Overfitting, Training, Testing and Validation Sets - Confusion matrix - Accuracy metrics - ROC Curve - Basic Statistics: Averages, Variance and Covariance, The Gaussian - The Bias-Variance trade off - Applications of Machine Learning.
+
+UNIT II: SUPERVISED LEARNING (9 Hrs)
+
+Regression: Linear Regression - Multivariate Regression - Classification: Linear Discriminant Analysis, Logistic Regression - K-Nearest Neighbor classifier. Decision Tree based methods for classification and Regression - Ensemble methods.
+
+UNIT III: UNSUPERVISED LEARNING (9 Hrs)
+
+Clustering - K-Means clustering, Hierarchical clustering - The Curse of Dimensionality - Dimensionality Reduction - Principal Component Analysis (PCA) - Probabilistic PCA - Independent Components analysis (ICA).
+
+UNIT IV: ARTIFICIAL NEURAL NETWORKS AND KERNEL MACHINES (9 Hrs)
+
+Perceptron - Multilayer perceptron - Back Propagation - Initialization, Training and Validation Support Vector Machines (SVM) as a linear and non-linear classifier - Limitations of SVM.
+
+UNIT V: PROBABILISTIC GRAPHICAL MODELS (9 Hrs)
+
+Bayesian Networks - Learning Naive Bayes classifiers - Markov Models - Hidden Markov Models - Sampling - Basic sampling methods - Monte Carlo - Reinforcement Learning.
+
+📖 REFERENCES
+
+TEXT BOOKS
+
+Kevin P. Murphy, "Machine Learning: A Probabilistic Perspective", MIT Press, 2012.
+
+Stephen Marsland, "Machine Learning-An Algorithmic Perspective", CRC Press, 2009.
+
+Saikat Dutt, Subramanian Chandramouli, Amit Kumar Das, "Machine Learning", Pearson Education, 2018.
+
+Christopher Bishop, "Pattern Recognition and Machine Learning" Springer, 2011.
+
+REFERENCE BOOKS
+
+Andreas C. Muller, "Introduction to Machine Learning with Python: A Guide for Data Scientists", O'Reilly, 2016.
+
+Sebastian Raschka, "Python Machine Learning", Packt Publishing, 2015.
